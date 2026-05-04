@@ -1,0 +1,214 @@
+[gd_scene load_steps=11 format=3 uid="uid://p3xnxtpwdkm7"]
+
+[ext_resource type="Script" uid="uid://c8ntayiolw1be" path="res://scripts/orderDisplay.gd" id="1_somo4"]
+[ext_resource type="Shader" uid="uid://ksjpc7ex7j27" path="res://shaders/order.gdshader" id="2_2k6rg"]
+[ext_resource type="Texture2D" uid="uid://byykkk0hxybxd" path="res://sprites/items/order_pad.png" id="3_wsyb0"]
+[ext_resource type="Theme" uid="uid://bgjenrfft1uhb" path="res://themes/t_orderWriting.tres" id="4_2k6rg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wy35d"]
+shader = ExtResource("2_2k6rg")
+shader_parameter/tex = ExtResource("3_wsyb0")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2k6rg"]
+
+[sub_resource type="Animation" id="Animation_wy35d"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("p_Texture:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_82rgs"]
+resource_name = "page_slideDown"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("p_Texture:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(-325, -0.25, 0, 0.25, 0, 0, -0.16666667, 0, 0, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_wsyb0"]
+resource_name = "page_slideUp"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("p_Texture:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, -325, -0.16666667, 0, 0, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_tddik"]
+_data = {
+&"RESET": SubResource("Animation_wy35d"),
+&"page_slideDown": SubResource("Animation_82rgs"),
+&"page_slideUp": SubResource("Animation_wsyb0")
+}
+
+[node name="order" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_somo4")
+
+[node name="p_Texture" type="Panel" parent="."]
+material = SubResource("ShaderMaterial_wy35d")
+layout_mode = 0
+offset_right = 340.0
+offset_bottom = 375.0
+
+[node name="t_DrinkTitle" type="RichTextLabel" parent="p_Texture"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(290, 40)
+layout_mode = 0
+offset_left = 32.0
+offset_right = 322.0
+offset_bottom = 40.0
+focus_mode = 0
+focus_behavior_recursive = 1
+theme = ExtResource("4_2k6rg")
+theme_override_font_sizes/normal_font_size = 20
+text = "[DRINKTITLE]"
+scroll_active = false
+shortcut_keys_enabled = false
+
+[node name="t_CupType" type="RichTextLabel" parent="p_Texture"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 25)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 44.0
+offset_right = 282.0
+offset_bottom = 69.0
+theme = ExtResource("4_2k6rg")
+text = "[CUPTYPE]"
+scroll_active = false
+
+[node name="t_BaseLiquid" type="RichTextLabel" parent="p_Texture"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 25)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 75.0
+offset_right = 282.0
+offset_bottom = 100.0
+theme = ExtResource("4_2k6rg")
+theme_override_font_sizes/normal_font_size = 20
+text = "[BASELIQUID]"
+scroll_active = false
+
+[node name="t_AddInSlot1" type="RichTextLabel" parent="p_Texture"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 25)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 111.0
+offset_right = 282.0
+offset_bottom = 136.0
+theme = ExtResource("4_2k6rg")
+text = "[ADD-IN]"
+scroll_active = false
+
+[node name="t_AddInSlot2" type="RichTextLabel" parent="p_Texture"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 25)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 147.0
+offset_right = 282.0
+offset_bottom = 172.0
+theme = ExtResource("4_2k6rg")
+text = "[ADD-IN]"
+scroll_active = false
+
+[node name="t_AddInSlot3" type="RichTextLabel" parent="p_Texture"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 25)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 183.0
+offset_right = 282.0
+offset_bottom = 208.0
+theme = ExtResource("4_2k6rg")
+text = "[ADD-IN]"
+scroll_active = false
+
+[node name="t_AddInSlot4" type="RichTextLabel" parent="p_Texture"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 25)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 217.0
+offset_right = 282.0
+offset_bottom = 242.0
+theme = ExtResource("4_2k6rg")
+text = "[ADD-IN]"
+scroll_active = false
+
+[node name="t_AddInSlot5" type="RichTextLabel" parent="p_Texture"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 25)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 251.0
+offset_right = 282.0
+offset_bottom = 276.0
+theme = ExtResource("4_2k6rg")
+text = "[ADD-IN]"
+scroll_active = false
+
+[node name="t_AddInSlot6" type="RichTextLabel" parent="p_Texture"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 25)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 286.0
+offset_right = 282.0
+offset_bottom = 311.0
+theme = ExtResource("4_2k6rg")
+text = "[ADD-IN]"
+scroll_active = false
+
+[node name="b_slideUp" type="Button" parent="p_Texture"]
+custom_minimum_size = Vector2(340, 40)
+layout_mode = 0
+offset_right = 340.0
+offset_bottom = 40.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2k6rg")
+
+[node name="b_Submit" type="Button" parent="p_Texture"]
+custom_minimum_size = Vector2(125, 40)
+layout_mode = 0
+offset_left = 16.0
+offset_top = 327.0
+offset_right = 141.0
+offset_bottom = 367.0
+text = "Submit Order"
+
+[node name="ani_orderPage" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_tddik")
+}
+
+[connection signal="button_up" from="p_Texture/b_slideUp" to="." method="_on_b_slide_up_button_up"]
+[connection signal="toggled" from="p_Texture/b_slideUp" to="." method="_on_b_slide_up_toggled"]
+[connection signal="button_up" from="p_Texture/b_Submit" to="." method="_on_b_submit_button_up"]

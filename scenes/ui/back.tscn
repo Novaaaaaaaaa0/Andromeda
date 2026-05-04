@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://c2r1qp5ti45wk"]
+
+[ext_resource type="Theme" uid="uid://r0ubhvy0t35g" path="res://themes/b_back.tres" id="1_271ag"]
+
+[node name="p_Back" type="PanelContainer"]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 60.0
+offset_bottom = 60.0
+theme = ExtResource("1_271ag")
+
+[node name="b_Back" type="Button" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+theme = ExtResource("1_271ag")
+text = "Back"
+flat = true

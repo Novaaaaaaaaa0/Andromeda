@@ -1,0 +1,7 @@
+[gd_resource type="StyleBoxLine" format=3 uid="uid://uayjf1pp30u5"]
+
+[resource]
+color = Color(0.30588236, 0.30588236, 0.30588236, 0.7411765)
+grow_begin = 20.0
+grow_end = 20.0
+thickness = 5

@@ -1,0 +1,97 @@
+[gd_scene load_steps=8 format=3 uid="uid://ciakrmtvfj11q"]
+
+[ext_resource type="Script" uid="uid://c4qi4rpaodn2a" path="res://scripts/main_cafe.gd" id="1_de0wi"]
+[ext_resource type="Texture2D" uid="uid://i08rwj1s7l0q" path="res://backgrounds/cafe-bg.png" id="2_qifwr"]
+[ext_resource type="Texture2D" uid="uid://bobh63p8itqqn" path="res://backgrounds/cafe-fg.png" id="3_c2152"]
+[ext_resource type="PackedScene" uid="uid://ds2eet3yy6nmg" path="res://scenes/ui/dialog-box.tscn" id="3_qifwr"]
+[ext_resource type="Theme" uid="uid://dopqxg385e8uw" path="res://themes/c_DEBUG.tres" id="4_qifwr"]
+[ext_resource type="PackedScene" uid="uid://cw52y8e0x7mdb" path="res://scenes/transition_scene.tscn" id="6_7i37m"]
+[ext_resource type="Theme" uid="uid://cpfof3gw6ted6" path="res://themes/t_textInput.tres" id="7_cc1jb"]
+
+[node name="Cafe" type="Node2D"]
+script = ExtResource("1_de0wi")
+
+[node name="TransitionScene" parent="." instance=ExtResource("6_7i37m")]
+z_index = 2
+
+[node name="t_Background" type="TextureRect" parent="."]
+visibility_layer = 2
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("2_qifwr")
+
+[node name="t_Foreground" type="TextureRect" parent="."]
+visibility_layer = 2
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("3_c2152")
+
+[node name="c_DEBUG" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1920, 1080)
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme = ExtResource("4_qifwr")
+
+[node name="t_DEBUG" type="RichTextLabel" parent="c_DEBUG"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+horizontal_alignment = 2
+
+[node name="cl_Dialog" type="CanvasLayer" parent="."]
+unique_name_in_owner = true
+
+[node name="DialogUI" parent="cl_Dialog" instance=ExtResource("3_qifwr")]
+unique_name_in_owner = true
+
+[node name="TEMPSAVE" type="Button" parent="."]
+custom_minimum_size = Vector2(100, 100)
+offset_left = 1794.0
+offset_top = 16.0
+offset_right = 1894.0
+offset_bottom = 116.0
+text = "SAVE"
+
+[node name="TEMPSAVE2" type="Button" parent="."]
+custom_minimum_size = Vector2(100, 100)
+offset_left = 1684.0
+offset_top = 16.0
+offset_right = 1784.0
+offset_bottom = 116.0
+text = "TEST"
+
+[node name="p_nameInput" type="Panel" parent="."]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(1920, 1080)
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="l_nameTitle" type="Label" parent="p_nameInput"]
+layout_mode = 0
+offset_left = 673.0
+offset_top = 341.0
+offset_right = 1273.0
+offset_bottom = 447.0
+theme = ExtResource("7_cc1jb")
+text = "What's your name?"
+horizontal_alignment = 1
+
+[node name="le_nameEdit" type="LineEdit" parent="p_nameInput"]
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 0
+offset_left = 721.0
+offset_top = 480.0
+offset_right = 1221.0
+offset_bottom = 600.0
+theme = ExtResource("7_cc1jb")
+placeholder_text = "Click here to edit..."
+alignment = 1
+context_menu_enabled = false
+emoji_menu_enabled = false
+caret_blink = true
+
+[connection signal="button_up" from="TEMPSAVE" to="." method="_on_tempsave_button_up"]
+[connection signal="button_up" from="TEMPSAVE2" to="." method="_on_tempsave_2_button_up"]
+[connection signal="text_submitted" from="p_nameInput/le_nameEdit" to="." method="_on_le_name_edit_text_submitted"]

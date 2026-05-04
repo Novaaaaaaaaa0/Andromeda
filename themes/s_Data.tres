@@ -1,0 +1,8 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://e2xn2f25bepy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_quhim"]
+content_margin_left = 40.0
+
+[resource]
+RichTextLabel/font_sizes/normal_font_size = 30
+RichTextLabel/styles/normal = SubResource("StyleBoxEmpty_quhim")

@@ -1,0 +1,12 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://7ik14wujynxc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2lmyk"]
+bg_color = Color(0.24840015, 0.24840021, 0.24840006, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[resource]
+Button/font_sizes/font_size = 16
+Button/styles/normal = SubResource("StyleBoxFlat_2lmyk")

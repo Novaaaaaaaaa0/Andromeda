@@ -1,0 +1,8 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://c2o5jqst6vym2"]
+
+[ext_resource type="FontFile" uid="uid://dmwxgqeqk8qna" path="res://fonts/Milk Choco.otf" id="1_x38gt"]
+
+[resource]
+Label/colors/font_color = Color(0.13501206, 0.13501206, 0.13501206, 1)
+Label/font_sizes/font_size = 50
+Label/fonts/font = ExtResource("1_x38gt")

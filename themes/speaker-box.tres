@@ -1,0 +1,30 @@
+[gd_resource type="Theme" load_steps=4 format=3 uid="uid://ogvnpr0biko"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_forw1"]
+bg_color = Color(0.45983493, 0.6658315, 0.3903201, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_epm72"]
+bg_color = Color(0.38039216, 0.28627452, 0.24313726, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.2627451, 0.20784314, 0.16862746, 1)
+corner_radius_top_left = 75
+corner_radius_top_right = 75
+corner_radius_bottom_right = 75
+corner_radius_bottom_left = 75
+shadow_color = Color(0.24705882, 0.16470589, 0.105882354, 0.68235296)
+shadow_offset = Vector2(0, 25)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0g4d0"]
+
+[resource]
+/styles/bg = SubResource("StyleBoxFlat_forw1")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_epm72")
+RichTextLabel/font_sizes/bold_font_size = 60
+RichTextLabel/font_sizes/bold_italics_font_size = 60
+RichTextLabel/font_sizes/italics_font_size = 60
+RichTextLabel/font_sizes/mono_font_size = 60
+RichTextLabel/font_sizes/normal_font_size = 60
+RichTextLabel/styles/normal = SubResource("StyleBoxEmpty_0g4d0")

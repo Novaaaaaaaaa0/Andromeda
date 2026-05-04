@@ -1,0 +1,113 @@
+[gd_scene load_steps=6 format=3 uid="uid://b08hwfx1e6s41"]
+
+[ext_resource type="Texture2D" uid="uid://uc5glkcj41gx" path="res://backgrounds/fridge-bg.png" id="1_ipvyg"]
+[ext_resource type="Script" uid="uid://bcvdiq0xaprt5" path="res://scripts/fridge.gd" id="1_sp1gv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buvrw"]
+bg_color = Color(0.36587572, 0.6613408, 0.6337745, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ipvyg"]
+bg_color = Color(0.9092426, 0.44271845, 0.33454913, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sp1gv"]
+bg_color = Color(0.9888212, 0.32496527, 0.48275602, 1)
+
+[node name="fridge" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_sp1gv")
+
+[node name="t_Background" type="TextureRect" parent="."]
+visibility_layer = 2
+layout_mode = 0
+offset_right = 820.0
+offset_bottom = 1080.0
+texture = ExtResource("1_ipvyg")
+stretch_mode = 2
+
+[node name="b_Ice" type="Button" parent="."]
+custom_minimum_size = Vector2(330, 200)
+layout_mode = 0
+offset_left = 59.0
+offset_top = 120.0
+offset_right = 339.0
+offset_bottom = 320.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_buvrw")
+text = "Ice Cube Box"
+
+[node name="c_BottomShelf" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 754.0
+offset_right = 708.0
+offset_bottom = 954.0
+theme_override_constants/separation = 3
+
+[node name="b_Whole" type="Button" parent="c_BottomShelf"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 200)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ipvyg")
+text = "Whole"
+
+[node name="b_2Percent" type="Button" parent="c_BottomShelf"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 200)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ipvyg")
+text = "2%"
+
+[node name="b_Almond" type="Button" parent="c_BottomShelf"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 200)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ipvyg")
+text = "Almond"
+
+[node name="b_Oat" type="Button" parent="c_BottomShelf"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 200)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ipvyg")
+text = "Oat"
+
+[node name="b_Skim" type="Button" parent="c_BottomShelf"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 200)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ipvyg")
+text = "Skim"
+
+[node name="b_Coconut" type="Button" parent="c_BottomShelf"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 200)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ipvyg")
+text = "Coconut"
+
+[node name="b_Soy" type="Button" parent="c_BottomShelf"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 200)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ipvyg")
+text = "Soy"
+
+[node name="b_ColdWater" type="Button" parent="."]
+custom_minimum_size = Vector2(200, 230)
+layout_mode = 0
+offset_left = 63.0
+offset_top = 415.0
+offset_right = 263.0
+offset_bottom = 645.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_sp1gv")
+text = "Cold Water"
+
+[connection signal="button_up" from="b_Ice" to="." method="_on_b_ice_button_up"]
+[connection signal="button_up" from="c_BottomShelf/b_Whole" to="." method="_on_b_whole_button_up"]
+[connection signal="button_up" from="c_BottomShelf/b_2Percent" to="." method="_on_b_2_percent_button_up"]
+[connection signal="button_up" from="c_BottomShelf/b_Almond" to="." method="_on_b_almond_button_up"]
+[connection signal="button_up" from="c_BottomShelf/b_Oat" to="." method="_on_b_oat_button_up"]
+[connection signal="button_up" from="c_BottomShelf/b_Skim" to="." method="_on_b_skim_button_up"]
+[connection signal="button_up" from="c_BottomShelf/b_Coconut" to="." method="_on_b_coconut_button_up"]
+[connection signal="button_up" from="c_BottomShelf/b_Soy" to="." method="_on_b_soy_button_up"]
+[connection signal="button_up" from="b_ColdWater" to="." method="_on_b_cold_water_button_up"]

@@ -1,0 +1,9 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://cpfof3gw6ted6"]
+
+[ext_resource type="FontFile" uid="uid://dmwxgqeqk8qna" path="res://fonts/Milk Choco.otf" id="1_hpo7u"]
+
+[resource]
+Label/font_sizes/font_size = 80
+Label/fonts/font = ExtResource("1_hpo7u")
+LineEdit/font_sizes/font_size = 40
+LineEdit/fonts/font = ExtResource("1_hpo7u")

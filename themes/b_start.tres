@@ -1,0 +1,11 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://bwwpno7nojd5t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pexfm"]
+bg_color = Color(0.534668, 0.7226577, 0.42910808, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[resource]
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_pexfm")

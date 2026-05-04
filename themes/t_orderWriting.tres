@@ -1,0 +1,9 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://bgjenrfft1uhb"]
+
+[ext_resource type="FontFile" uid="uid://dmwxgqeqk8qna" path="res://fonts/Milk Choco.otf" id="1_i8u1a"]
+
+[resource]
+RichTextLabel/colors/default_color = Color(0.25565878, 0.25565878, 0.25565878, 1)
+RichTextLabel/constants/line_separation = -10
+RichTextLabel/font_sizes/normal_font_size = 20
+RichTextLabel/fonts/normal_font = ExtResource("1_i8u1a")

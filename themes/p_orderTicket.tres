@@ -1,0 +1,19 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://dg63wld5ek5xl"]
+
+[ext_resource type="FontFile" uid="uid://dmwxgqeqk8qna" path="res://fonts/Milk Choco.otf" id="1_eyemv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x1kim"]
+bg_color = Color(0.7764706, 0.8, 0.85882354, 0)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[resource]
+Panel/styles/panel = SubResource("StyleBoxFlat_x1kim")
+RichTextLabel/colors/default_color = Color(0.0885599, 0.0885599, 0.0885599, 1)
+RichTextLabel/fonts/bold_font = ExtResource("1_eyemv")
+RichTextLabel/fonts/bold_italics_font = ExtResource("1_eyemv")
+RichTextLabel/fonts/italics_font = ExtResource("1_eyemv")
+RichTextLabel/fonts/mono_font = ExtResource("1_eyemv")
+RichTextLabel/fonts/normal_font = ExtResource("1_eyemv")

@@ -1,0 +1,396 @@
+[gd_scene load_steps=19 format=3 uid="uid://bcmpbc87j8j21"]
+
+[ext_resource type="Script" uid="uid://7u77ofqsht5s" path="res://scripts/load_screen.gd" id="1_lmnes"]
+[ext_resource type="PackedScene" uid="uid://c2r1qp5ti45wk" path="res://scenes/ui/back.tscn" id="1_lvv7l"]
+[ext_resource type="Theme" uid="uid://cjvppfdrf2u24" path="res://themes/t_titles.tres" id="2_ew5hp"]
+[ext_resource type="Theme" uid="uid://dvfeh6caidbs4" path="res://themes/b_savepanels.tres" id="3_41a3w"]
+[ext_resource type="Theme" uid="uid://cbvkjqx2815cs" path="res://themes/s_PlayerName.tres" id="4_5hneh"]
+[ext_resource type="Theme" uid="uid://e2xn2f25bepy" path="res://themes/s_Data.tres" id="5_5hneh"]
+[ext_resource type="Theme" uid="uid://bf76h3ehg8nxr" path="res://themes/s_NewGame.tres" id="5_ebptx"]
+[ext_resource type="StyleBox" uid="uid://uayjf1pp30u5" path="res://themes/s_SeparatorOptions.tres" id="8_1l51d"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ebptx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1l51d"]
+
+[sub_resource type="Theme" id="Theme_p0754"]
+ScrollContainer/styles/focus = SubResource("StyleBoxEmpty_ebptx")
+ScrollContainer/styles/panel = SubResource("StyleBoxEmpty_1l51d")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5qji5"]
+content_margin_left = 187.0
+content_margin_top = 50.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gj6do"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lmnes"]
+
+[sub_resource type="Gradient" id="Gradient_ebptx"]
+offsets = PackedFloat32Array(0, 0.67897725, 0.73295456, 1)
+colors = PackedColorArray(0.84705883, 0.84705883, 0.84705883, 1, 0.8474744, 0.84747446, 0.8474743, 1, 0.7294118, 0.7294118, 0.7294118, 0, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_1l51d"]
+gradient = SubResource("Gradient_ebptx")
+width = 15
+height = 15
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p0754"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mpow6"]
+
+[node name="LoadScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lmnes")
+
+[node name="c_Saves" type="ScrollContainer" parent="."]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme = SubResource("Theme_p0754")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_5qji5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gj6do")
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="c_Saves" type="VBoxContainer" parent="c_Saves"]
+custom_minimum_size = Vector2(1600, 900)
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="t_Title" type="RichTextLabel" parent="c_Saves/c_Saves"]
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme = ExtResource("2_ew5hp")
+text = "Saves"
+
+[node name="c_Save1" type="PanelContainer" parent="c_Saves/c_Saves"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 275)
+layout_mode = 2
+theme = ExtResource("3_41a3w")
+
+[node name="t1_NewGame" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save1"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1600, 275)
+layout_mode = 2
+theme = ExtResource("5_ebptx")
+text = "New Game"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="c1_Split" type="VBoxContainer" parent="c_Saves/c_Saves/c_Save1"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="t1_PlayerName" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save1/c1_Split"]
+unique_name_in_owner = true
+clip_contents = false
+custom_minimum_size = Vector2(50, 70)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("4_5hneh")
+text = "[PLAYERNAME]"
+
+[node name="t1_SaveNumber" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save1/c1_Split"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62.5)
+layout_mode = 2
+theme = ExtResource("5_5hneh")
+text = "Save #[SAVENUM]"
+
+[node name="s_SavePadding" type="HSeparator" parent="c_Saves/c_Saves/c_Save1/c1_Split"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_lmnes")
+
+[node name="t1_DayData" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save1/c1_Split"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62.5)
+layout_mode = 2
+theme = ExtResource("5_5hneh")
+text = "Day [CURRENTDAY]
+"
+vertical_alignment = 2
+
+[node name="c_Bottom" type="HBoxContainer" parent="c_Saves/c_Saves/c_Save1/c1_Split"]
+layout_mode = 2
+
+[node name="t1_TimeData" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save1/c1_Split/c_Bottom"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1450, 62.5)
+layout_mode = 2
+theme = ExtResource("5_5hneh")
+text = "Last Saved at [TIMESTAMP]"
+
+[node name="b_Save1" type="Button" parent="c_Saves/c_Saves/c_Save1"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1600, 275)
+layout_mode = 2
+flat = true
+
+[node name="b1_Options" type="Button" parent="c_Saves/c_Saves/c_Save1"]
+custom_minimum_size = Vector2(140, 62.5)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+flat = true
+
+[node name="Sprite2D" type="Sprite2D" parent="c_Saves/c_Saves/c_Save1/b1_Options"]
+position = Vector2(11.5, 30.5)
+texture = SubResource("GradientTexture2D_1l51d")
+offset = Vector2(30, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="c_Saves/c_Saves/c_Save1/b1_Options"]
+position = Vector2(31.5, 30.5)
+texture = SubResource("GradientTexture2D_1l51d")
+offset = Vector2(30, 0)
+
+[node name="Sprite2D3" type="Sprite2D" parent="c_Saves/c_Saves/c_Save1/b1_Options"]
+position = Vector2(51.5, 30.5)
+texture = SubResource("GradientTexture2D_1l51d")
+offset = Vector2(30, 0)
+
+[node name="c_Save2" type="PanelContainer" parent="c_Saves/c_Saves"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 275)
+layout_mode = 2
+theme = ExtResource("3_41a3w")
+
+[node name="t2_NewGame" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1600, 275)
+layout_mode = 2
+theme = ExtResource("5_ebptx")
+text = "New Game"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="c2_Split" type="VBoxContainer" parent="c_Saves/c_Saves/c_Save2"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="t2_PlayerName" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save2/c2_Split"]
+unique_name_in_owner = true
+clip_contents = false
+custom_minimum_size = Vector2(50, 70)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("4_5hneh")
+text = "[PLAYERNAME]"
+
+[node name="t2_SaveNumber" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save2/c2_Split"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62.5)
+layout_mode = 2
+theme = ExtResource("5_5hneh")
+text = "Save #[SAVENUM]"
+
+[node name="s_SavePadding" type="HSeparator" parent="c_Saves/c_Saves/c_Save2/c2_Split"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_lmnes")
+
+[node name="t2_DayData" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save2/c2_Split"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62.5)
+layout_mode = 2
+theme = ExtResource("5_5hneh")
+text = "Day [CURRENTDAY]
+"
+vertical_alignment = 2
+
+[node name="t2_TimeData" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save2/c2_Split"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62.5)
+layout_mode = 2
+theme = ExtResource("5_5hneh")
+text = "Last Saved at [TIMESTAMP]"
+
+[node name="b_Save2" type="Button" parent="c_Saves/c_Saves/c_Save2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1600, 292)
+layout_mode = 2
+flat = true
+
+[node name="b2_Options" type="Button" parent="c_Saves/c_Saves/c_Save2"]
+custom_minimum_size = Vector2(140, 62.5)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+flat = true
+
+[node name="Sprite2D" type="Sprite2D" parent="c_Saves/c_Saves/c_Save2/b2_Options"]
+position = Vector2(11.5, 30.5)
+texture = SubResource("GradientTexture2D_1l51d")
+offset = Vector2(30, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="c_Saves/c_Saves/c_Save2/b2_Options"]
+position = Vector2(31.5, 30.5)
+texture = SubResource("GradientTexture2D_1l51d")
+offset = Vector2(30, 0)
+
+[node name="Sprite2D3" type="Sprite2D" parent="c_Saves/c_Saves/c_Save2/b2_Options"]
+position = Vector2(51.5, 30.5)
+texture = SubResource("GradientTexture2D_1l51d")
+offset = Vector2(30, 0)
+
+[node name="c_Save3" type="PanelContainer" parent="c_Saves/c_Saves"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 275)
+layout_mode = 2
+theme = ExtResource("3_41a3w")
+
+[node name="t3_NewGame" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save3"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1600, 275)
+layout_mode = 2
+theme = ExtResource("5_ebptx")
+text = "New Game"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="b_Save3" type="Button" parent="c_Saves/c_Saves/c_Save3"]
+unique_name_in_owner = true
+layout_mode = 2
+flat = true
+
+[node name="c3_Split" type="VBoxContainer" parent="c_Saves/c_Saves/c_Save3"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="t3_PlayerName" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save3/c3_Split"]
+unique_name_in_owner = true
+clip_contents = false
+custom_minimum_size = Vector2(50, 70)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("4_5hneh")
+text = "[PLAYERNAME]"
+
+[node name="t3_SaveNumber" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save3/c3_Split"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62.5)
+layout_mode = 2
+theme = ExtResource("5_5hneh")
+text = "Save #[SAVENUM]"
+
+[node name="s_SavePadding" type="HSeparator" parent="c_Saves/c_Saves/c_Save3/c3_Split"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_lmnes")
+
+[node name="t3_DayData" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save3/c3_Split"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62.5)
+layout_mode = 2
+theme = ExtResource("5_5hneh")
+text = "Day [CURRENTDAY]
+"
+vertical_alignment = 2
+
+[node name="t3_TimeData" type="RichTextLabel" parent="c_Saves/c_Saves/c_Save3/c3_Split"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62.5)
+layout_mode = 2
+theme = ExtResource("5_5hneh")
+text = "Last Saved at [TIMESTAMP]"
+
+[node name="b3_Options" type="Button" parent="c_Saves/c_Saves/c_Save3"]
+custom_minimum_size = Vector2(140, 62.5)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+flat = true
+
+[node name="Sprite2D" type="Sprite2D" parent="c_Saves/c_Saves/c_Save3/b3_Options"]
+position = Vector2(11.5, 30.5)
+texture = SubResource("GradientTexture2D_1l51d")
+offset = Vector2(30, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="c_Saves/c_Saves/c_Save3/b3_Options"]
+position = Vector2(31.5, 30.5)
+texture = SubResource("GradientTexture2D_1l51d")
+offset = Vector2(30, 0)
+
+[node name="Sprite2D3" type="Sprite2D" parent="c_Saves/c_Saves/c_Save3/b3_Options"]
+position = Vector2(51.5, 30.5)
+texture = SubResource("GradientTexture2D_1l51d")
+offset = Vector2(30, 0)
+
+[node name="c_SaveOptionsBg" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="c_SaveOptions" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(600, 700)
+layout_mode = 0
+offset_left = 650.0
+offset_top = 200.0
+offset_right = 1250.0
+offset_bottom = 900.0
+
+[node name="t_SaveOptionsTitle" type="RichTextLabel" parent="c_SaveOptions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(600, 100)
+layout_mode = 2
+theme = ExtResource("2_ew5hp")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_p0754")
+text = "Save Options"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="b_SaveDelete" type="Button" parent="c_SaveOptions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(600, 150)
+layout_mode = 2
+theme = ExtResource("3_41a3w")
+text = "Delete Save File"
+
+[node name="s_OptionsPadding" type="HSeparator" parent="c_SaveOptions"]
+custom_minimum_size = Vector2(600, 375)
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_mpow6")
+
+[node name="HSeparator" type="HSeparator" parent="c_SaveOptions"]
+custom_minimum_size = Vector2(600, 50)
+layout_mode = 2
+theme_override_styles/separator = ExtResource("8_1l51d")
+
+[node name="b_ExitSaveOptions" type="Button" parent="c_SaveOptions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(600, 150)
+layout_mode = 2
+theme = ExtResource("3_41a3w")
+text = "Go back"
+
+[node name="p_Back" parent="." instance=ExtResource("1_lvv7l")]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 200.0
+offset_bottom = 100.0
+
+[connection signal="button_up" from="c_Saves/c_Saves/c_Save1/b_Save1" to="." method="_on_b_save_1_button_up"]
+[connection signal="button_up" from="c_Saves/c_Saves/c_Save1/b1_Options" to="." method="_on_b_1_options_button_up"]
+[connection signal="button_up" from="c_Saves/c_Saves/c_Save2/b_Save2" to="." method="_on_b_save_2_button_up"]
+[connection signal="button_up" from="c_Saves/c_Saves/c_Save2/b2_Options" to="." method="_on_b_2_options_button_up"]
+[connection signal="button_up" from="c_Saves/c_Saves/c_Save3/b_Save3" to="." method="_on_b_save_3_button_up"]
+[connection signal="button_up" from="c_Saves/c_Saves/c_Save3/b3_Options" to="." method="_on_b_3_options_button_up"]
+[connection signal="button_up" from="c_SaveOptions/b_SaveDelete" to="." method="_on_b_save_delete_button_up"]
+[connection signal="button_up" from="c_SaveOptions/b_ExitSaveOptions" to="." method="_on_b_exit_save_options_button_up"]

@@ -1,0 +1,15 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://cov6xpf37lf1k"]
+
+[ext_resource type="FontFile" uid="uid://dmwxgqeqk8qna" path="res://fonts/Milk Choco.otf" id="1_ubat6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xw2oj"]
+bg_color = Color(0.84897333, 0.49699354, 0.2962641, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[resource]
+Button/font_sizes/font_size = 30
+Button/fonts/font = ExtResource("1_ubat6")
+Button/styles/normal = SubResource("StyleBoxFlat_xw2oj")

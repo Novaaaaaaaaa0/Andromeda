@@ -1,0 +1,9 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://cjvppfdrf2u24"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ij2c2"]
+content_margin_left = 29.0
+content_margin_top = 19.0
+
+[resource]
+RichTextLabel/font_sizes/normal_font_size = 60
+RichTextLabel/styles/normal = SubResource("StyleBoxEmpty_ij2c2")

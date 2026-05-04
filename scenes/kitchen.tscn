@@ -1,0 +1,888 @@
+[gd_scene load_steps=134 format=3 uid="uid://g2ioep4vcv4f"]
+
+[ext_resource type="Script" uid="uid://cs1vjy3bog5ne" path="res://scripts/buttons/kitchen_navi.gd" id="1_2b6py"]
+[ext_resource type="Texture2D" uid="uid://blokq31mwtd74" path="res://backgrounds/kitchen-bg.png" id="1_7ilqw"]
+[ext_resource type="Script" uid="uid://bg76ona05c2k5" path="res://scripts/kitchen_main.gd" id="2_j1h31"]
+[ext_resource type="PackedScene" uid="uid://cw52y8e0x7mdb" path="res://scenes/transition_scene.tscn" id="2_rkaha"]
+[ext_resource type="Texture2D" uid="uid://daksptia4av5t" path="res://sprites/ingredients/powders/drawers_base.png" id="4_cwf2y"]
+[ext_resource type="Texture2D" uid="uid://bwxnvdrrfi0lr" path="res://sprites/ingredients/powders/sugar/su_Empty.png" id="6_yhj8x"]
+[ext_resource type="Texture2D" uid="uid://c8knfmbpiiphl" path="res://sprites/ingredients/powders/sugar/su_1-6.png" id="7_4bubr"]
+[ext_resource type="Texture2D" uid="uid://cwnmg672qtjoh" path="res://sprites/ingredients/powders/sugar/su_2-6.png" id="8_mxbvx"]
+[ext_resource type="Texture2D" uid="uid://c0d6ngbht8mr4" path="res://sprites/ingredients/powders/sugar/su_3-6.png" id="9_gxw0q"]
+[ext_resource type="Texture2D" uid="uid://bcutxcgqo7tn0" path="res://sprites/ingredients/powders/sugar/su_4-6.png" id="10_jkhea"]
+[ext_resource type="Texture2D" uid="uid://c734yjr5sqbpj" path="res://sprites/ingredients/syrups/vanilla/v_0-10.png" id="10_mbcyj"]
+[ext_resource type="Texture2D" uid="uid://q82fbpf3va3" path="res://sprites/ingredients/powders/sugar/su_5-6.png" id="11_ot8e7"]
+[ext_resource type="Texture2D" uid="uid://b3cwikce6qn06" path="res://sprites/ingredients/syrups/vanilla/v_1-10.png" id="11_psp1i"]
+[ext_resource type="Texture2D" uid="uid://d0h0uhhp6djvm" path="res://sprites/ingredients/syrups/vanilla/v_2-10.png" id="12_lxurs"]
+[ext_resource type="Texture2D" uid="uid://d2plk7lk65jsn" path="res://sprites/ingredients/powders/sugar/su_Full.png" id="12_nt20u"]
+[ext_resource type="Texture2D" uid="uid://dd00gb5kf8gtg" path="res://sprites/ingredients/syrups/vanilla/v_3-10.png" id="13_7vcjq"]
+[ext_resource type="Texture2D" uid="uid://dvhska4ctid8n" path="res://sprites/ingredients/powders/cinnamon/ci_Empty.png" id="13_juobe"]
+[ext_resource type="Texture2D" uid="uid://dy038ejcngpik" path="res://sprites/ingredients/syrups/vanilla/v_4-10.png" id="14_8vv5g"]
+[ext_resource type="Texture2D" uid="uid://5udpo4rb6pp6" path="res://sprites/ingredients/powders/cinnamon/ci_5-6.png" id="14_vygwd"]
+[ext_resource type="Texture2D" uid="uid://tf7rmhp4wj5l" path="res://sprites/ingredients/syrups/vanilla/v_5-10.png" id="15_5hhqf"]
+[ext_resource type="Texture2D" uid="uid://cfwyghdw2ghba" path="res://sprites/ingredients/powders/cinnamon/ci_4-6.png" id="15_tnv4b"]
+[ext_resource type="Texture2D" uid="uid://bh74ryw22toye" path="res://sprites/ingredients/syrups/vanilla/v_6-10.png" id="16_q21mm"]
+[ext_resource type="Texture2D" uid="uid://cwgenk7dbn1m1" path="res://sprites/ingredients/powders/cinnamon/ci_3-6.png" id="16_s4afo"]
+[ext_resource type="Texture2D" uid="uid://bx4674805h1wo" path="res://sprites/ingredients/powders/cinnamon/ci_2-6.png" id="17_8w36c"]
+[ext_resource type="Texture2D" uid="uid://bfwjrhrp8yhs6" path="res://sprites/ingredients/syrups/vanilla/v_7-10.png" id="17_mnhhk"]
+[ext_resource type="Texture2D" uid="uid://0fqifoyv3j7d" path="res://sprites/ingredients/syrups/vanilla/v_8-10.png" id="18_1cet2"]
+[ext_resource type="Texture2D" uid="uid://bc1or5y22fddk" path="res://sprites/ingredients/powders/cinnamon/ci_1-6.png" id="18_rkaha"]
+[ext_resource type="Texture2D" uid="uid://cm4t35681ovxu" path="res://sprites/ingredients/powders/cinnamon/ci_Full.png" id="19_524kl"]
+[ext_resource type="Texture2D" uid="uid://pw7tnwmal2al" path="res://sprites/ingredients/syrups/vanilla/v_9-10.png" id="19_j5uij"]
+[ext_resource type="Texture2D" uid="uid://ba3nfm7wueurt" path="res://sprites/ingredients/powders/brown_sugar/br_Empty.png" id="20_642sg"]
+[ext_resource type="Texture2D" uid="uid://b52sjidb0ddwu" path="res://sprites/ingredients/syrups/vanilla/v_Full.png" id="20_tpccs"]
+[ext_resource type="Texture2D" uid="uid://dwwp82qcsfpro" path="res://sprites/ingredients/powders/brown_sugar/br_5-6.png" id="21_3wjot"]
+[ext_resource type="Texture2D" uid="uid://brsgqmdnv6wop" path="res://sprites/ingredients/syrups/chocolate/ch_10-10.png" id="22_36et5"]
+[ext_resource type="Texture2D" uid="uid://dpxlp0uy71480" path="res://sprites/ingredients/powders/brown_sugar/br_4-6.png" id="22_s7thf"]
+[ext_resource type="Texture2D" uid="uid://cgh801f415l0i" path="res://sprites/ingredients/syrups/chocolate/ch_9-10.png" id="23_7cvrr"]
+[ext_resource type="Texture2D" uid="uid://b2veje3un10xo" path="res://sprites/ingredients/powders/brown_sugar/br_3-6.png" id="23_kr775"]
+[ext_resource type="Texture2D" uid="uid://bm6u6cabreei6" path="res://sprites/ingredients/syrups/chocolate/ch_8-10.png" id="24_lvvf4"]
+[ext_resource type="Texture2D" uid="uid://beos4u81nhkvq" path="res://sprites/ingredients/powders/brown_sugar/br_2-6.png" id="24_ncilh"]
+[ext_resource type="Texture2D" uid="uid://cwilxxsop0h" path="res://sprites/ingredients/powders/brown_sugar/br_1-6.png" id="25_7yasx"]
+[ext_resource type="Texture2D" uid="uid://bkamn1sv1bmc" path="res://sprites/ingredients/syrups/chocolate/ch_7-10.png" id="25_cieeo"]
+[ext_resource type="Texture2D" uid="uid://hs0omqcm4xch" path="res://sprites/ingredients/powders/brown_sugar/br_Full.png" id="26_7c2d1"]
+[ext_resource type="Texture2D" uid="uid://hnyo43o56hex" path="res://sprites/ingredients/syrups/chocolate/ch_6-10.png" id="26_aj0r3"]
+[ext_resource type="Texture2D" uid="uid://dd3xycwndbbda" path="res://sprites/ingredients/syrups/chocolate/ch_5-10.png" id="27_d7r0a"]
+[ext_resource type="Texture2D" uid="uid://cay4f8po6k5y1" path="res://sprites/ingredients/powders/matcha/ma_Empty.png" id="27_kow65"]
+[ext_resource type="Texture2D" uid="uid://b5abowf0gyt1u" path="res://sprites/ingredients/powders/matcha/ma_5-6.png" id="28_1mcmm"]
+[ext_resource type="Texture2D" uid="uid://fieo0pt1jnc3" path="res://sprites/ingredients/syrups/chocolate/ch_4-10.png" id="28_frf47"]
+[ext_resource type="Texture2D" uid="uid://clduaqr3j4uq3" path="res://sprites/ingredients/syrups/chocolate/ch_3-10.png" id="29_1siqs"]
+[ext_resource type="Texture2D" uid="uid://dvu3e86miaow4" path="res://sprites/ingredients/powders/matcha/ma_4-6.png" id="29_fgn34"]
+[ext_resource type="Texture2D" uid="uid://baqgywu4dis4y" path="res://sprites/ingredients/syrups/chocolate/ch_2-10.png" id="30_gho0h"]
+[ext_resource type="Texture2D" uid="uid://dqj8csm4fif4x" path="res://sprites/ingredients/powders/matcha/ma_3-6.png" id="30_ih520"]
+[ext_resource type="Texture2D" uid="uid://bassnd3t65kme" path="res://sprites/ingredients/syrups/chocolate/ch_1-10.png" id="31_fbqej"]
+[ext_resource type="Texture2D" uid="uid://da7q7nunhb7ou" path="res://sprites/ingredients/powders/matcha/ma_2-6.png" id="31_tujth"]
+[ext_resource type="Texture2D" uid="uid://dqwie2b78jck4" path="res://sprites/ingredients/syrups/chocolate/ch_Full.png" id="32_clwqs"]
+[ext_resource type="Texture2D" uid="uid://v2u5h2u5dpo6" path="res://sprites/ingredients/powders/matcha/ma_1-6.png" id="32_ji16h"]
+[ext_resource type="Texture2D" uid="uid://dpvb2j7d4erqn" path="res://sprites/ingredients/powders/matcha/ma_Full.png" id="33_hfsis"]
+[ext_resource type="Texture2D" uid="uid://culsfn8le2x8d" path="res://sprites/ingredients/syrups/caramel/c_10-10.png" id="34_de2mg"]
+[ext_resource type="Texture2D" uid="uid://xuq6fw2pxxhn" path="res://sprites/ingredients/syrups/caramel/c_9-10.png" id="35_swq8l"]
+[ext_resource type="Texture2D" uid="uid://b52leaf4icek7" path="res://sprites/ingredients/syrups/caramel/c_8-10.png" id="36_r87tc"]
+[ext_resource type="Texture2D" uid="uid://qk8h4t4sh4cl" path="res://sprites/ingredients/syrups/caramel/c_7-10.png" id="37_xk64l"]
+[ext_resource type="Texture2D" uid="uid://bxkv40ts3p27" path="res://sprites/ingredients/syrups/caramel/c_6-10.png" id="38_igyye"]
+[ext_resource type="Texture2D" uid="uid://b5dbf5fkajwp0" path="res://sprites/ingredients/syrups/caramel/c_5-10.png" id="39_sh27m"]
+[ext_resource type="Texture2D" uid="uid://dqt8gdrbn1ib2" path="res://sprites/ingredients/syrups/caramel/c_4-10.png" id="40_30fne"]
+[ext_resource type="Texture2D" uid="uid://dq84j6515ngp5" path="res://sprites/ingredients/syrups/caramel/c_3-10.png" id="41_hsv4d"]
+[ext_resource type="Texture2D" uid="uid://bop7frj2mn0f3" path="res://sprites/ingredients/syrups/caramel/c_2-10.png" id="42_hx1yq"]
+[ext_resource type="Texture2D" uid="uid://qopqehoa1r00" path="res://sprites/ingredients/syrups/caramel/c_1-10.png" id="43_5dipu"]
+[ext_resource type="Texture2D" uid="uid://b0xqsgxei3hq2" path="res://sprites/ingredients/syrups/caramel/c_Full.png" id="44_ggb88"]
+[ext_resource type="Texture2D" uid="uid://b0x6vh7cbrcnd" path="res://sprites/ingredients/syrups/strawberry/s_10-10.png" id="46_clwqs"]
+[ext_resource type="Texture2D" uid="uid://c1r2yycr6vseg" path="res://sprites/ingredients/syrups/strawberry/s_9-10.png" id="47_de2mg"]
+[ext_resource type="Texture2D" uid="uid://ck8hglkwmuln1" path="res://sprites/ingredients/syrups/strawberry/s_8-10.png" id="48_swq8l"]
+[ext_resource type="Texture2D" uid="uid://cjpiksqov6jwu" path="res://sprites/ingredients/syrups/strawberry/s_7-10.png" id="49_r87tc"]
+[ext_resource type="Texture2D" uid="uid://bixi2ohkoawl" path="res://sprites/ingredients/syrups/strawberry/s_6-10.png" id="50_xk64l"]
+[ext_resource type="Texture2D" uid="uid://dtpt64oi0qqy5" path="res://sprites/ingredients/syrups/strawberry/s_5-10.png" id="51_igyye"]
+[ext_resource type="Texture2D" uid="uid://b8sgh7gny23bi" path="res://sprites/ingredients/syrups/strawberry/s_4-10.png" id="52_sh27m"]
+[ext_resource type="Texture2D" uid="uid://bm4oyytqk1v0x" path="res://sprites/ingredients/syrups/strawberry/s_3-10.png" id="53_30fne"]
+[ext_resource type="Texture2D" uid="uid://bbii3saelg8lv" path="res://sprites/ingredients/syrups/strawberry/s_2-10.png" id="54_hsv4d"]
+[ext_resource type="Texture2D" uid="uid://bt2ts04fqki43" path="res://sprites/ingredients/syrups/strawberry/s_1-10.png" id="55_hx1yq"]
+[ext_resource type="Texture2D" uid="uid://cxuu5ns0i2l57" path="res://sprites/ingredients/syrups/strawberry/s_Full.png" id="56_5dipu"]
+[ext_resource type="Texture2D" uid="uid://bog2hv6p6l6xh" path="res://sprites/ingredients/syrups/ cherry /che_10-10.png" id="58_cho25"]
+[ext_resource type="Texture2D" uid="uid://bt3qkbq0xm75s" path="res://sprites/ingredients/syrups/ cherry /che_9-10.png" id="59_nylry"]
+[ext_resource type="Texture2D" uid="uid://dgfvdghjoglgj" path="res://sprites/ingredients/syrups/ cherry /che_8-10.png" id="60_knauv"]
+[ext_resource type="Texture2D" uid="uid://bh5ejh6jdd825" path="res://sprites/ingredients/syrups/ cherry /che_7-10.png" id="61_wy14m"]
+[ext_resource type="Texture2D" uid="uid://nthm13ptvxrf" path="res://sprites/ingredients/syrups/ cherry /che_6-10.png" id="62_l68i3"]
+[ext_resource type="Texture2D" uid="uid://otvdvf3k20c5" path="res://sprites/ingredients/syrups/ cherry /che_5-10.png" id="63_h2rto"]
+[ext_resource type="Texture2D" uid="uid://cya4fi2tfxvrv" path="res://sprites/ingredients/syrups/ cherry /che_4-10.png" id="64_en7gb"]
+[ext_resource type="Texture2D" uid="uid://orhtxsfcnrns" path="res://sprites/ingredients/syrups/ cherry /che_3-10.png" id="65_bqb0c"]
+[ext_resource type="Texture2D" uid="uid://bomyihwoag73l" path="res://sprites/ingredients/syrups/ cherry /che_2-10.png" id="66_cvtdl"]
+[ext_resource type="Texture2D" uid="uid://b2u3soqpaftj4" path="res://sprites/ingredients/syrups/ cherry /che_1-10.png" id="67_40l35"]
+[ext_resource type="Texture2D" uid="uid://b2k7ipyfc0j55" path="res://sprites/ingredients/syrups/ cherry /che_Full.png" id="68_bji68"]
+[ext_resource type="Texture2D" uid="uid://d25rbetiu60xs" path="res://sprites/ingredients/syrups/blueberry/b_10-10.png" id="70_bji68"]
+[ext_resource type="Texture2D" uid="uid://cssskuc66o1cy" path="res://sprites/ingredients/syrups/blueberry/b_9-10.png" id="71_4prn5"]
+[ext_resource type="Texture2D" uid="uid://dmtrucajweo71" path="res://sprites/ingredients/syrups/blueberry/b_8-10.png" id="72_4a0qq"]
+[ext_resource type="Texture2D" uid="uid://dd8dx3xofd0we" path="res://sprites/ingredients/syrups/blueberry/b_7-10.png" id="73_6fd53"]
+[ext_resource type="Texture2D" uid="uid://bjxtxeamh6kdj" path="res://sprites/ingredients/syrups/blueberry/b_6-10.png" id="74_6jeki"]
+[ext_resource type="Texture2D" uid="uid://bwmma046vhgy7" path="res://sprites/ingredients/syrups/blueberry/b_5-10.png" id="75_ut0vy"]
+[ext_resource type="Texture2D" uid="uid://1h3vga1utbk8" path="res://sprites/ingredients/syrups/blueberry/b_4-10.png" id="76_6hx8l"]
+[ext_resource type="Texture2D" uid="uid://frhnp4aod8ay" path="res://sprites/ingredients/syrups/blueberry/b_3-10.png" id="77_4mn4o"]
+[ext_resource type="Texture2D" uid="uid://ct3wm6364gn8y" path="res://sprites/ingredients/syrups/blueberry/b_2-10.png" id="78_ivess"]
+[ext_resource type="Texture2D" uid="uid://b70oqh5si0w8i" path="res://sprites/ingredients/syrups/blueberry/b_1-10.png" id="79_rotjq"]
+[ext_resource type="Texture2D" uid="uid://dgopcxsvp6nr8" path="res://sprites/ingredients/syrups/blueberry/b_Full.png" id="80_ot4ot"]
+[ext_resource type="Texture2D" uid="uid://3p4rfg5x7lf8" path="res://sprites/items/Coffee_Maker.png" id="100_bar5q"]
+[ext_resource type="Texture2D" uid="uid://c37tcdbkm4fni" path="res://sprites/items/grounds/gr_0.png" id="101_8wmrq"]
+[ext_resource type="Texture2D" uid="uid://je3nu3pouokj" path="res://sprites/items/grounds/gr_1.png" id="102_yhj8x"]
+[ext_resource type="Texture2D" uid="uid://b0yt55nya8k70" path="res://sprites/items/grounds/gr_2.png" id="103_4bubr"]
+[ext_resource type="Texture2D" uid="uid://u31sj5423s3q" path="res://sprites/items/jug/jug_10.png" id="104_tnv4b"]
+[ext_resource type="Texture2D" uid="uid://cjwqn04cndxqx" path="res://sprites/items/jug/jug_9.png" id="105_s4afo"]
+[ext_resource type="Texture2D" uid="uid://k0vqulm1lfm7" path="res://sprites/items/jug/jug_8.png" id="106_8w36c"]
+[ext_resource type="Texture2D" uid="uid://c3h07s2pco46s" path="res://sprites/items/jug/jug_7.png" id="107_rkaha"]
+[ext_resource type="Texture2D" uid="uid://dr2o3ft3l60tm" path="res://sprites/items/jug/jug_6.png" id="108_524kl"]
+[ext_resource type="Texture2D" uid="uid://cwyr2k5ni725s" path="res://sprites/items/jug/jug_5.png" id="109_642sg"]
+[ext_resource type="Texture2D" uid="uid://crlb0tn34wes4" path="res://sprites/items/jug/jug_4.png" id="110_3wjot"]
+[ext_resource type="Texture2D" uid="uid://dfxkqih5nxd5y" path="res://sprites/items/jug/jug_3.png" id="111_s7thf"]
+[ext_resource type="Texture2D" uid="uid://b58x0gw6rq5sx" path="res://sprites/items/jug/jug_2.png" id="112_kr775"]
+[ext_resource type="Texture2D" uid="uid://d0ici2jjy2c3n" path="res://sprites/items/jug/jug_1.png" id="113_ncilh"]
+[ext_resource type="Texture2D" uid="uid://c80ve513hy0l7" path="res://sprites/items/jug/jug_0.png" id="114_7yasx"]
+[ext_resource type="PackedScene" uid="uid://b08hwfx1e6s41" path="res://scenes/fridge.tscn" id="114_juobe"]
+[ext_resource type="PackedScene" uid="uid://bvlx63ytyvjwq" path="res://scenes/pantry.tscn" id="115_vygwd"]
+[ext_resource type="PackedScene" uid="uid://p3xnxtpwdkm7" path="res://scenes/order.tscn" id="116_8w36c"]
+[ext_resource type="AnimationLibrary" uid="uid://b1w53tqqn0jsf" path="res://animations/global.res" id="116_vygwd"]
+[ext_resource type="AnimationLibrary" uid="uid://cg08dmymfp7rw" path="res://animations/pantry.res" id="117_s4afo"]
+[ext_resource type="AnimationLibrary" uid="uid://c6o4lvx7skmle" path="res://animations/fridge.res" id="118_8w36c"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xe8ci"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_yhj8x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4bubr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mxbvx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gxw0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_jkhea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ot8e7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_nt20u")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tkdix"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_juobe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_vygwd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_tnv4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_s4afo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_8w36c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_rkaha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_524kl")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_62b2l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_642sg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_3wjot")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_s7thf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_kr775")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ncilh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_7yasx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_7c2d1")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5638e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_kow65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_1mcmm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_fgn34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_ih520")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_tujth")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_ji16h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_hfsis")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hxncp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_mbcyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_psp1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_lxurs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_7vcjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8vv5g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_5hhqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_q21mm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_mnhhk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_1cet2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_j5uij")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_tpccs")
+}],
+"loop": true,
+"name": &"default",
+"speed": 0.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_de2mg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_36et5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7cvrr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_lvvf4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_cieeo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_aj0r3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_d7r0a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_frf47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_1siqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_gho0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_fbqej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_clwqs")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7cvrr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_de2mg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_swq8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_r87tc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_xk64l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_igyye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_sh27m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_30fne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_hsv4d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_hx1yq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_5dipu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_ggb88")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ggb88"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("46_clwqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_de2mg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_swq8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_r87tc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_xk64l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_igyye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_sh27m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_30fne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_hsv4d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_hx1yq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_5dipu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4a0qq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("58_cho25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_nylry")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_knauv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_wy14m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_l68i3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_h2rto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_en7gb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_bqb0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_cvtdl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_40l35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_bji68")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_83vec"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("70_bji68")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_4prn5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_4a0qq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_6fd53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_6jeki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_ut0vy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_6hx8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_4mn4o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_ivess")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_rotjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_ot4ot")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mxbvx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("103_4bubr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_yhj8x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_8wmrq")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7c2d1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("104_tnv4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_s4afo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_8w36c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_rkaha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_524kl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_642sg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_3wjot")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_s7thf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_kr775")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_ncilh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_7yasx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vygwd"]
+bg_color = Color(0.42867947, 0.67860925, 0.30057895, 1)
+
+[node name="Kitchen" type="Node2D"]
+script = ExtResource("1_2b6py")
+
+[node name="TransitionScene" parent="." instance=ExtResource("2_rkaha")]
+z_index = 1
+
+[node name="main" type="Node2D" parent="."]
+script = ExtResource("2_j1h31")
+
+[node name="t_Background" type="TextureRect" parent="main"]
+visibility_layer = 2
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("1_7ilqw")
+
+[node name="temp_Title" type="RichTextLabel" parent="main"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_right = 1920.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 100
+text = "Kitchen - Main Area"
+horizontal_alignment = 1
+
+[node name="t_Drawers_Base" type="TextureRect" parent="main"]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("4_cwf2y")
+
+[node name="hb_powders" type="HBoxContainer" parent="main"]
+custom_minimum_size = Vector2(200, 180)
+offset_left = 952.0
+offset_top = 495.0
+offset_right = 1182.0
+offset_bottom = 675.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+
+[node name="b_Sugar" type="Button" parent="main/hb_powders"]
+custom_minimum_size = Vector2(230, 180)
+layout_mode = 2
+focus_mode = 0
+flat = true
+
+[node name="s_Sugar" type="AnimatedSprite2D" parent="main/hb_powders/b_Sugar"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_xe8ci")
+frame = 6
+centered = false
+offset = Vector2(-4, -15)
+
+[node name="b_Cinnamon" type="Button" parent="main/hb_powders"]
+custom_minimum_size = Vector2(250, 180)
+layout_mode = 2
+focus_mode = 0
+flat = true
+
+[node name="s_Cinnamon" type="AnimatedSprite2D" parent="main/hb_powders/b_Cinnamon"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_tkdix")
+frame = 6
+centered = false
+offset = Vector2(-4, -15)
+
+[node name="b_Brown_Sugar" type="Button" parent="main/hb_powders"]
+custom_minimum_size = Vector2(230, 180)
+layout_mode = 2
+focus_mode = 0
+flat = true
+
+[node name="s_Brown_Sugar" type="AnimatedSprite2D" parent="main/hb_powders/b_Brown_Sugar"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_62b2l")
+frame = 6
+centered = false
+offset = Vector2(-18, -15)
+
+[node name="b_Matcha" type="Button" parent="main/hb_powders"]
+custom_minimum_size = Vector2(230, 180)
+layout_mode = 2
+focus_mode = 0
+flat = true
+
+[node name="s_Matcha" type="AnimatedSprite2D" parent="main/hb_powders/b_Matcha"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_5638e")
+frame = 6
+centered = false
+offset = Vector2(-12, -15)
+
+[node name="hb_Syrups" type="HBoxContainer" parent="main"]
+custom_minimum_size = Vector2(900, 475)
+offset_left = 989.0
+offset_top = 6.0
+offset_right = 1909.0
+offset_bottom = 496.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="b_Vanilla" type="Button" parent="main/hb_Syrups"]
+custom_minimum_size = Vector2(150, 490)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+focus_mode = 0
+flat = true
+
+[node name="s_Vanilla" type="AnimatedSprite2D" parent="main/hb_Syrups/b_Vanilla"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_hxncp")
+frame = 10
+centered = false
+offset = Vector2(-8, 0)
+
+[node name="b_Chocolate" type="Button" parent="main/hb_Syrups"]
+custom_minimum_size = Vector2(150, 490)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+focus_mode = 0
+flat = true
+
+[node name="s_Chocolate" type="AnimatedSprite2D" parent="main/hb_Syrups/b_Chocolate"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_de2mg")
+frame = 10
+centered = false
+offset = Vector2(-8, 0)
+
+[node name="b_Caramel" type="Button" parent="main/hb_Syrups"]
+custom_minimum_size = Vector2(150, 490)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+flat = true
+
+[node name="s_Caramel" type="AnimatedSprite2D" parent="main/hb_Syrups/b_Caramel"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_7cvrr")
+frame = 10
+centered = false
+offset = Vector2(-8, 0)
+
+[node name="b_Strawberry" type="Button" parent="main/hb_Syrups"]
+custom_minimum_size = Vector2(150, 490)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+flat = true
+
+[node name="s_Strawberry" type="AnimatedSprite2D" parent="main/hb_Syrups/b_Strawberry"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_ggb88")
+frame = 10
+centered = false
+offset = Vector2(-8, 0)
+
+[node name="b_Cherry" type="Button" parent="main/hb_Syrups"]
+custom_minimum_size = Vector2(150, 490)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+flat = true
+
+[node name="s_Cherry" type="AnimatedSprite2D" parent="main/hb_Syrups/b_Cherry"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_4a0qq")
+frame = 10
+centered = false
+offset = Vector2(-8, 0)
+
+[node name="b_Blueberry" type="Button" parent="main/hb_Syrups"]
+custom_minimum_size = Vector2(150, 490)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+flat = true
+
+[node name="s_Blueberry" type="AnimatedSprite2D" parent="main/hb_Syrups/b_Blueberry"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_83vec")
+frame = 10
+centered = false
+offset = Vector2(-12, 0)
+
+[node name="s_Machine" type="Sprite2D" parent="main"]
+position = Vector2(57, 146)
+texture = ExtResource("100_bar5q")
+centered = false
+offset = Vector2(-50, -150)
+
+[node name="b_MachineButton" type="Button" parent="main/s_Machine"]
+custom_minimum_size = Vector2(75, 75)
+offset_left = 225.0
+offset_top = 125.0
+offset_right = 300.0
+offset_bottom = 205.0
+focus_mode = 0
+flat = true
+
+[node name="b_Grounds" type="Button" parent="main"]
+custom_minimum_size = Vector2(260, 185)
+offset_left = 80.0
+offset_top = 27.0
+offset_right = 340.0
+offset_bottom = 212.0
+focus_mode = 0
+flat = true
+
+[node name="s_Grounds" type="AnimatedSprite2D" parent="main/b_Grounds"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_mxbvx")
+frame = 2
+centered = false
+offset = Vector2(-20, -10)
+
+[node name="b_Jug" type="Button" parent="main"]
+custom_minimum_size = Vector2(235, 220)
+offset_left = 20.0
+offset_top = 395.0
+offset_right = 255.0
+offset_bottom = 615.0
+scale = Vector2(1.2, 1.2)
+focus_mode = 0
+flat = true
+
+[node name="s_Jug" type="AnimatedSprite2D" parent="main/b_Jug"]
+unique_name_in_owner = true
+sprite_frames = SubResource("SpriteFrames_7c2d1")
+frame = 10
+centered = false
+offset = Vector2(-10, -15)
+
+[node name="b_Kitchen_Left" type="Button" parent="main"]
+custom_minimum_size = Vector2(80, 130)
+offset_left = 10.0
+offset_top = 950.0
+offset_right = 90.000854
+offset_bottom = 1080.0002
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+flat = true
+
+[node name="p_Kitchen_Left2" type="Polygon2D" parent="main/b_Kitchen_Left"]
+position = Vector2(0, 69)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(0, 50, 75, 0, 0, -50)
+
+[node name="b_Kitchen_Right" type="Button" parent="main"]
+custom_minimum_size = Vector2(80, 130)
+offset_left = 1835.0
+offset_top = 950.0
+offset_right = 1915.0005
+offset_bottom = 1080.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+flat = true
+
+[node name="p_Kitchen_Right" type="Polygon2D" parent="main/b_Kitchen_Right"]
+position = Vector2(-3, 71)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(75, 50, 0, 0, 75, -50)
+
+[node name="b_Espresso" type="Button" parent="main"]
+custom_minimum_size = Vector2(150, 170)
+offset_left = 288.0
+offset_top = 375.0
+offset_right = 438.0
+offset_bottom = 545.0
+flat = true
+
+[node name="TEMP_CUP" type="RichTextLabel" parent="main"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 200)
+offset_left = 855.0
+offset_top = 637.0
+offset_right = 1005.0
+offset_bottom = 837.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_vygwd")
+text = "TEMP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="fridge" parent="." instance=ExtResource("114_juobe")]
+offset_left = 2000.0
+offset_right = 2000.0
+
+[node name="pantry" parent="." instance=ExtResource("115_vygwd")]
+
+[node name="order" parent="." instance=ExtResource("116_8w36c")]
+offset_left = 1015.0
+offset_top = 1030.0
+offset_right = 1015.0
+offset_bottom = 1030.0
+
+[node name="ani_Pantry" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": ExtResource("116_vygwd"),
+&"pantry": ExtResource("117_s4afo")
+}
+
+[node name="ani_Fridge" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": ExtResource("116_vygwd"),
+&"fridge": ExtResource("118_8w36c")
+}
+
+[node name="time_Animations" type="Timer" parent="."]
+unique_name_in_owner = true
+
+[connection signal="button_up" from="main/hb_powders/b_Sugar" to="main" method="_on_b_sugar_button_up"]
+[connection signal="pressed" from="main/hb_powders/b_Cinnamon" to="main" method="_on_b_cinnamon_pressed"]
+[connection signal="pressed" from="main/hb_powders/b_Brown_Sugar" to="main" method="_on_b_brown_sugar_pressed"]
+[connection signal="button_up" from="main/hb_powders/b_Matcha" to="main" method="_on_b_matcha_button_up"]
+[connection signal="button_up" from="main/hb_Syrups/b_Vanilla" to="main" method="_on_b_vanilla_button_up"]
+[connection signal="button_up" from="main/hb_Syrups/b_Chocolate" to="main" method="_on_b_chocolate_button_up"]
+[connection signal="button_up" from="main/hb_Syrups/b_Caramel" to="main" method="_on_b_caramel_button_up"]
+[connection signal="button_up" from="main/hb_Syrups/b_Strawberry" to="main" method="_on_b_strawberry_button_up"]
+[connection signal="button_up" from="main/hb_Syrups/b_Cherry" to="main" method="_on_b_cherry_button_up"]
+[connection signal="button_up" from="main/hb_Syrups/b_Blueberry" to="main" method="_on_b_blueberry_button_up"]
+[connection signal="button_up" from="main/s_Machine/b_MachineButton" to="main" method="_on_b_machine_button_button_up"]
+[connection signal="button_up" from="main/b_Jug" to="main" method="_on_b_jug_button_up"]
+[connection signal="pressed" from="main/b_Kitchen_Left" to="." method="_on_b_kitchen_left_pressed"]
+[connection signal="pressed" from="main/b_Kitchen_Right" to="." method="_on_b_kitchen_right_pressed"]
+[connection signal="button_up" from="main/b_Espresso" to="main" method="_on_b_espresso_button_up"]

@@ -1,0 +1,20 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://dvfeh6caidbs4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4viv8"]
+bg_color = Color(0.09803922, 0.09803922, 0.09803922, 0.7411765)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hyteb"]
+bg_color = Color(0.5058824, 0.36078432, 0.27058825, 0.5411765)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[resource]
+Button/font_sizes/font_size = 50
+Button/styles/normal = SubResource("StyleBoxFlat_4viv8")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_hyteb")

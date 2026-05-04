@@ -1,0 +1,130 @@
+[gd_scene load_steps=13 format=3 uid="uid://gcbeyxj72ma7"]
+
+[ext_resource type="Texture2D" uid="uid://dmicvajlgfecx" path="res://backgrounds/title-bg.png" id="1_20w21"]
+[ext_resource type="Script" uid="uid://bonvif7h54tgc" path="res://scripts/title_screen.gd" id="1_xbjre"]
+[ext_resource type="Texture2D" uid="uid://cdi4sc36uwa26" path="res://art/title-screen/t-main.png" id="2_jxmxp"]
+[ext_resource type="PackedScene" uid="uid://cw52y8e0x7mdb" path="res://scenes/transition_scene.tscn" id="2_rdlrg"]
+[ext_resource type="Theme" uid="uid://bwwpno7nojd5t" path="res://themes/b_start.tres" id="4_ea4wn"]
+[ext_resource type="Theme" uid="uid://csvrlpdm73470" path="res://themes/b_title-font.tres" id="5_hn8m7"]
+[ext_resource type="Theme" uid="uid://cb6o2vbvq2xw6" path="res://themes/b_load.tres" id="6_qbrw2"]
+[ext_resource type="Theme" uid="uid://cluu1p8budhwc" path="res://themes/b_settings.tres" id="7_rdlrg"]
+[ext_resource type="PackedScene" uid="uid://cyed6l72fcxvg" path="res://scenes/ui/settings.tscn" id="8_hn8m7"]
+[ext_resource type="PackedScene" uid="uid://bcmpbc87j8j21" path="res://scenes/ui/load-screen.tscn" id="9_qbrw2"]
+[ext_resource type="PackedScene" uid="uid://ds2eet3yy6nmg" path="res://scenes/ui/dialog-box.tscn" id="11_3jehp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hn8m7"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_xbjre")
+
+[node name="TransitionScene" parent="." instance=ExtResource("2_rdlrg")]
+z_index = 1
+
+[node name="t_Background" type="TextureRect" parent="."]
+z_index = -1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("1_20w21")
+
+[node name="c_TitleOptions" type="AspectRatioContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1920, 1080)
+layout_direction = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="t_Title" type="TextureRect" parent="c_TitleOptions"]
+layout_mode = 2
+texture = ExtResource("2_jxmxp")
+
+[node name="c_Buttons" type="VBoxContainer" parent="c_TitleOptions"]
+custom_minimum_size = Vector2(600, 1080)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="c_TitleOptions/c_Buttons"]
+custom_minimum_size = Vector2(600, 350)
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_hn8m7")
+
+[node name="p_Start" type="PanelContainer" parent="c_TitleOptions/c_Buttons"]
+layout_mode = 2
+theme = ExtResource("4_ea4wn")
+
+[node name="b_Start" type="Button" parent="c_TitleOptions/c_Buttons/p_Start"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(600, 125)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme = ExtResource("5_hn8m7")
+text = "Start"
+flat = true
+icon_alignment = 1
+
+[node name="p_Load" type="PanelContainer" parent="c_TitleOptions/c_Buttons"]
+layout_mode = 2
+theme = ExtResource("6_qbrw2")
+
+[node name="b_Load" type="Button" parent="c_TitleOptions/c_Buttons/p_Load"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(600, 125)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme = ExtResource("5_hn8m7")
+text = "Load Save
+"
+flat = true
+icon_alignment = 1
+
+[node name="p_Settings" type="PanelContainer" parent="c_TitleOptions/c_Buttons"]
+layout_mode = 2
+theme = ExtResource("7_rdlrg")
+
+[node name="b_Settings" type="Button" parent="c_TitleOptions/c_Buttons/p_Settings"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(600, 125)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme = ExtResource("5_hn8m7")
+text = "Settings"
+flat = true
+icon_alignment = 1
+
+[node name="Settings" parent="." instance=ExtResource("8_hn8m7")]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(1920, 1080)
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="p_Back" parent="Settings" index="0"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="LoadScreen" parent="." instance=ExtResource("9_qbrw2")]
+unique_name_in_owner = true
+visible = false
+
+[node name="DialogUI" parent="." instance=ExtResource("11_3jehp")]
+visible = false
+
+[connection signal="button_up" from="c_TitleOptions/c_Buttons/p_Start/b_Start" to="." method="_on_b_start_button_up"]
+[connection signal="button_up" from="c_TitleOptions/c_Buttons/p_Load/b_Load" to="." method="_on_b_load_button_up"]
+[connection signal="button_up" from="c_TitleOptions/c_Buttons/p_Settings/b_Settings" to="." method="_on_b_settings_button_up"]
+[connection signal="button_up" from="Settings/p_Back/b_Back" to="." method="_on_b_back_button_up"]
+[connection signal="button_up" from="LoadScreen/p_Back/b_Back" to="." method="_on_b_back_button_up"]
+
+[editable path="Settings"]
+[editable path="Settings/p_Back"]
+[editable path="LoadScreen"]
+[editable path="LoadScreen/p_Back"]
